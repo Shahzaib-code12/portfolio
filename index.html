@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Shahzaib — .NET Developer</title>
+<meta name="claude:search" content="Personal portfolio of Shahzaib, a .NET backend developer from Lahore. Browse his experience at Daewoo Pakistan and Nova Soft Tech with project tabs, skills, key projects and contact links. Dark and light themes with animated sections.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
 :root{--bg:#f6f7fb;--fg:#12142a;--mut:#5b6088;--card:#fff;--acc:#6d4aff;--acc2:#0ea5c6;--bd:#e1e4f2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -15,50 +16,53 @@ body{margin:0;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-
 .grad{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
 #pg{position:fixed;top:0;left:0;height:3px;width:0;z-index:20;background:linear-gradient(90deg,var(--acc),var(--acc2))}
 nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:calc(12px + env(safe-area-inset-top,0px)) 5vw 12px;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
-nav>b{font-size:1.1rem}
 nav div{display:flex;gap:18px;align-items:center;font-size:.88rem}
 nav a{color:var(--mut);text-decoration:none;position:relative;transition:color .2s}
 nav a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:var(--acc);transition:width .25s}
-nav a:hover{color:var(--fg)}nav a:hover::after{width:100%}
-.tg{background:var(--card);border:1px solid var(--bd);border-radius:50%;width:34px;height:34px;cursor:pointer;font-size:1rem;color:var(--fg);transition:transform .3s}.tg:hover{transform:rotate(25deg) scale(1.1)}
-section{max-width:1000px;margin:0 auto;padding:84px 5vw 24px}
+nav a:hover,nav a.on{color:var(--fg)}nav a:hover::after,nav a.on::after{width:100%}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc2);outline-offset:3px}
+.tg{background:var(--card);border:1px solid var(--bd);border-radius:50%;width:34px;height:34px;cursor:pointer;transition:transform .3s}.tg:hover{transform:rotate(25deg) scale(1.1)}
+section{max-width:1040px;margin:0 auto;padding:84px 5vw 24px}
 .hero{min-height:100vh;display:flex;align-items:center;gap:40px;flex-wrap:wrap-reverse;justify-content:center;position:relative}
-.hero>.tx{flex:1 1 340px}
-.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.3;z-index:-1;animation:float 9s ease-in-out infinite}
-.b1{width:320px;height:320px;background:var(--acc);top:10%;right:-60px}
-.b2{width:260px;height:260px;background:var(--acc2);bottom:8%;left:-60px;animation-delay:-4s}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px circle at var(--mx,70%) var(--my,30%),color-mix(in srgb,var(--acc) 16%,transparent),transparent 70%)}
+.hero>.tx{flex:1 1 340px;z-index:1}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.28;z-index:-1;animation:float 9s ease-in-out infinite}
+.b1{width:320px;height:320px;background:var(--acc);top:10%;right:-60px}.b2{width:260px;height:260px;background:var(--acc2);bottom:8%;left:-60px;animation-delay:-4s}
 @keyframes float{50%{transform:translate(-30px,40px) scale(1.15)}}
 .badge{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;padding:5px 14px;border:1px solid var(--bd);background:var(--card);border-radius:99px;animation:up .8s both}
 .badge i{width:8px;height:8px;border-radius:50%;background:#22c55e;animation:pulse 1.8s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.6)}100%{box-shadow:0 0 0 10px rgba(34,197,94,0)}}
-.hi{color:var(--acc);font-weight:600;letter-spacing:.08em;margin-top:18px;animation:up .8s .1s both}
-h1{font-size:clamp(2.6rem,8vw,4.6rem);line-height:1.08;margin:.15em 0;animation:up .8s .2s both}
+.hi{color:var(--acc);font-weight:600;margin-top:18px;animation:up .8s .1s both}
+h1{font-size:clamp(2.8rem,9vw,5rem);line-height:1.05;margin:.1em 0;letter-spacing:-.02em;animation:up .8s .2s both}
 .role{font-size:clamp(1.05rem,3.2vw,1.45rem);color:var(--mut);min-height:2.2em;animation:up .8s .3s both}
 .typ::after{content:"|";margin-left:2px;color:var(--acc);animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-@keyframes up{from{opacity:0;transform:translateY(24px)}}
-@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes blink{50%{opacity:0}}@keyframes up{from{opacity:0;transform:translateY(24px)}}@keyframes spin{to{transform:rotate(360deg)}}
 .cta{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap;animation:up .8s .45s both}
 .btn{padding:12px 24px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--acc);color:var(--fg);transition:transform .2s,box-shadow .2s;display:inline-block}
 .btn.p{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;border-color:transparent}
 .btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px color-mix(in srgb,var(--acc) 35%,transparent)}
-.dp{position:relative;width:min(280px,70vw);aspect-ratio:1;animation:up .9s .2s both;cursor:pointer}
+.dp{position:relative;width:min(270px,70vw);aspect-ratio:1;animation:up .9s .2s both;cursor:pointer;z-index:1}
 .dp::before{content:"";position:absolute;inset:-8px;border-radius:50%;background:conic-gradient(var(--acc),var(--acc2),var(--acc));animation:spin 6s linear infinite}
 .dp .in{position:absolute;inset:0;border-radius:50%;overflow:hidden;background:var(--card);display:flex;align-items:center;justify-content:center;flex-direction:column;border:6px solid var(--bg)}
-.dp img{width:100%;height:100%;object-fit:cover}
-.dp .ini{font-size:4rem;font-weight:800}.dp small{color:var(--mut);font-size:.75rem}
+.dp img{width:100%;height:100%;object-fit:cover}.dp .ini{font-size:4rem;font-weight:800}.dp small{color:var(--mut);font-size:.75rem}
 h2{font-size:1.9rem;margin:0 0 24px}h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;margin-top:8px;background:linear-gradient(90deg,var(--acc),var(--acc2))}
-.rv{opacity:0;transform:translateY(34px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
 .mut{color:var(--mut)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin-top:22px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;margin-top:22px}
 .stat{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px 18px}.stat b{display:block;font-size:2rem;color:var(--acc)}.stat small{color:var(--mut)}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}.chips span{font-size:.8rem;padding:5px 12px;border-radius:99px;border:1px solid var(--bd);background:var(--card);transition:transform .2s,border-color .2s}.chips span:hover{transform:translateY(-3px);border-color:var(--acc)}
-.tl{border-left:2px solid var(--bd);padding-left:24px;margin-left:6px}
-.job{position:relative;margin-bottom:34px}.job::before{content:"";position:absolute;left:-32px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px color-mix(in srgb,var(--acc) 22%,transparent)}
-.job h3{margin:0}.job .d{color:var(--acc);font-size:.85rem;font-weight:600}
-.pj{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 18px;margin-top:14px;transition:transform .2s,border-color .2s}.pj:hover{transform:translateX(6px);border-color:var(--acc)}
-.pj h4{margin:0 0 4px}.pj ul{margin:8px 0 0;padding-left:18px;color:var(--mut);font-size:.9rem}.pj li{margin-bottom:4px}
-.tech{font-size:.78rem;color:var(--acc2)}
+.job{margin-bottom:40px}.job h3{margin:0;font-size:1.3rem}.d{color:var(--acc);font-size:.85rem;font-weight:600;margin-bottom:14px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tab{background:var(--card);border:1px solid var(--bd);border-radius:99px;padding:8px 16px;cursor:pointer;font-size:.88rem;font-weight:500;transition:all .2s}
+.tab:hover{border-color:var(--acc)}.tab[aria-selected=true]{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;border-color:transparent}
+.pan{background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:26px;animation:up .5s both}
+.pan h4{margin:0;font-size:1.25rem}.pan>p{margin:6px 0 10px;color:var(--mut)}
+.tech{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 18px}.tech span{font-size:.74rem;padding:3px 10px;border-radius:99px;background:color-mix(in srgb,var(--acc2) 14%,transparent);color:var(--acc2)}
+.gs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.g{border-left:3px solid var(--acc);padding:2px 0 2px 14px;animation:up .5s both}
+.g h5{margin:0 0 6px;font-size:.95rem}.g ul{margin:0;padding-left:16px;color:var(--mut);font-size:.88rem}.g li{margin-bottom:5px}
+.out{margin-top:18px;padding:12px 16px;border-radius:12px;background:color-mix(in srgb,var(--acc) 10%,transparent);font-size:.9rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
 .card{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:24px;height:100%;transition:transform .15s,box-shadow .3s}
 .card:hover{box-shadow:0 18px 40px color-mix(in srgb,var(--acc) 22%,transparent)}
@@ -66,7 +70,7 @@ h2{font-size:1.9rem;margin:0 0 24px}h2::after{content:"";display:block;width:56p
 .tags{display:flex;gap:6px;flex-wrap:wrap}.tags span{font-size:.74rem;padding:3px 10px;border-radius:99px;background:color-mix(in srgb,var(--acc) 14%,transparent);color:var(--acc)}
 .ct{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
 footer{text-align:center;color:var(--mut);padding:40px 5vw;font-size:.85rem}
-@media (max-width:700px){nav div{gap:10px;font-size:.74rem}}
+@media (max-width:700px){nav div{gap:10px;font-size:.72rem}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -79,104 +83,99 @@ footer{text-align:center;color:var(--mut);padding:40px 5vw;font-size:.85rem}
 const {useState,useEffect,useRef}=React,h=React.createElement;
 const NAME="Shahzaib",EMAIL="hshahzaib676@gmail.com",PHONE="0336-8371851";
 const LINKEDIN="https://linkedin.com/in/hafiz-shahzaib-6635672bb";
-const STATS=[[5,"+","Production applications"],[8,"","RMS modules delivered"],[12,"","EPM history modules"],[58,"","Terminal locations managed"]];
-const STRENGTHS=[["🏛️","Backend Architecture","N-Tier design with Repository Pattern and Unit of Work."],["🔐","Secure by Design","JWT, ASP.NET Core Identity, RBAC and audit logging."],["⚡","Data & Performance","Stored procedures, SQL transactions and query optimization."],["📊","Reporting","Dashboards, Excel and PDF exports, email workflows."]];
+const STATS=[[5,"+","Production applications"],[8,"","RMS modules"],[12,"","EPM history modules"],[58,"","Terminals on the website"],[14,"+","UAT defects documented"]];
+const STRENGTHS=[["🏛️","Backend architecture","N-Tier design with Repository Pattern and Unit of Work."],["🔐","Secure by design","JWT, ASP.NET Core Identity, role-based access and audit logging."],["⚡","Data and performance","Stored procedures, SQL transactions and tuned queries."],["📊","Reporting","Dashboards, Excel and PDF exports, and email workflows."]];
 const STACK=[
 ["Backend",["C#","ASP.NET Core MVC",".NET 6","Web API","Entity Framework Core","LINQ","ADO.NET","Node.js","Express.js"]],
 ["Database",["SQL Server","T-SQL","Stored Procedures","SQL Transactions","MongoDB"]],
-["Frontend",["HTML5","CSS3","Bootstrap 5","Tailwind CSS","jQuery","AJAX","Razor Views","React.js","TypeScript","Angular","Chart.js","DataTables"]],
-["Architecture & Security",["N-Tier","Repository Pattern","Unit of Work","REST APIs","ASP.NET Core Identity","JWT","bcrypt","RBAC","Audit Logging"]],
-["Tools",["Visual Studio 2022","VS Code","SSMS","Postman","Git & GitHub","CI/CD"]]];
-const JOBS=[
-{r:".NET Developer",c:"Daewoo Pakistan",d:"Jun 2026 – Present",p:[
-{t:"Rent Management System (RMS)",s:"ASP.NET Core MVC · ADO.NET · SQL Server · jQuery · Chart.js",b:["Built and maintain 8 modules: Policy, Vendor, Owner, Insurer, Surveyor, Vehicle Type, Bus and Fixed Asset.","Delivered the Fixed Asset lifecycle: entry, editing, filtered reports with Excel export, audit logging and a Chart.js dashboard.","Designed the ANF Uniform Request workflow with master-detail transactions, approvals and automated email notifications.","Implemented user rights and session-based authorization; resolved production issues (HTTP 500, SQL exceptions)."]},
-{t:"Enterprise Performance Management (EPM)",s:"ASP.NET Core MVC · ADO.NET · SQL Server · jQuery",b:["Created Daily Feed workflows for 5 business units with real-time calculations and validation.","Prevented duplicate submissions using SQL transactions.","Produced mobile-responsive History views for 12 modules with role-based access control.","Added HTML-to-PDF export; improved usability with Select2 and SweetAlert2."]},
-{t:"Daewoo Express Corporate Website",s:"ASP.NET Core MVC · SQL Server · jQuery",b:["Replaced a hardcoded 58-terminal list with JSON-driven loading and in-memory caching.","Authored FAQ content for 10+ topics and led a UAT review documenting 14+ defects."]},
-{t:"Smart Transit Management System",s:"ASP.NET Core · ADO.NET · SQL Server",b:["Maintained 4 modules (Insurance, Outsourced Bus, Surveys, Complaints & Feedback) with dashboards and reporting."]},
-{t:"Care Connect (CRM)",s:"ASP.NET Core MVC · ADO.NET · Razor Partial Views · DataTables",b:["Extended the Quiz module with a countdown timer, automatic submission and date-filtered reports with DataTables export."]}]},
-{r:"Developer",c:"Nova Soft Tech",d:"Jan 2025 – May 2026",p:[
-{t:"5+ production applications on .NET and MERN",s:"ASP.NET Core · EF Core · Node.js · React · Angular",b:["Architected ASP.NET Core MVC apps with N-Tier, Repository and Unit of Work patterns and Identity-based RBAC.","Developed an e-commerce platform with product approval workflow, AJAX search and admin dashboard.","Engineered a banking and payroll system with secure transactions and financial reporting.","Constructed REST APIs with Node, Express, MongoDB and JWT; built React components with Hooks and Context API.","Developed the full front end of a VPN application in Angular and TypeScript."]}]}];
+["Frontend",["HTML5","CSS3","Bootstrap 5","Tailwind CSS","jQuery","AJAX","Fetch API","Razor Views","React.js","TypeScript","Angular","Chart.js","DataTables","Select2","SweetAlert2"]],
+["Architecture and security",["N-Tier","Repository Pattern","Unit of Work","REST APIs","ASP.NET Core Identity","JWT","bcrypt","RBAC","Audit Logging"]],
+["Integration and tools",["SMTP Email","RDLC Reports","html2canvas","jsPDF","Excel Export","Visual Studio 2022","SSMS","Postman","Git and GitHub","CI/CD"]]];
+const PROJ=[
+{n:"RMS",t:"Rent Management System",d:"Fleet, insurance and fixed-asset platform used across Daewoo terminals.",s:["ASP.NET Core MVC (.NET 6)","ADO.NET","SQL Server","jQuery / AJAX","Bootstrap 5","Chart.js","RDLC"],
+g:[["Core modules",["8 modules: Policy, Vendor, Owner, Insurer, Surveyor, Vehicle Type, Bus and Fixed Asset.","AJAX forms with cascading dropdowns, client-side validation and stored-procedure data access.","Secondary SQL Server database integrated for module-specific operations."]],
+["Fixed asset lifecycle",["Add form with automatic total cost, custodian dropdown filtered by city and division.","Report with 7 filters, Excel export and role-based Edit action.","Scrap and Relocate workflow with an audit log of quantity, status and location changes."]],
+["Analytics dashboard",["Chart.js doughnut and cone-bar charts by division, terminal and category.","Main Admin lands on the dashboard after login; data loads through stored procedures."]],
+["ANF uniform and stock",["Master-detail request with SQL transaction rollback, approve/reject and request history.","HTML email notifications to Head Office admins and requesters; HRMS API lookup.","Tailor voucher, stock in/out, stock reports and an 80mm thermal payment receipt."]],
+["Security and reliability",["User rights, session-based authorization, session-expiry auto-logout and secure cookies.","Server-side terminal restriction for non-admin roles; Change Password stored procedure.","Resolved HTTP 500 errors, DBNull casting, date parsing and JSON casing issues."]]],
+o:"Replaced manual asset, uniform and stock tracking with one role-aware system."},
+{n:"EPM",t:"Enterprise Performance Management",d:"Daily operational and financial reporting for Daewoo business units.",s:["ASP.NET Core MVC (.NET 6)","ADO.NET","SQL Server","jQuery / AJAX","html2canvas","jsPDF"],
+g:[["Daily Feed workflows",["5 units: Finance, Urban, FastEx, Fueling and EBS Operations.","Real-time calculations, variance display, conditional formatting and exception nomination.","Strict length and zero-value validation on every entry."]],
+["Data integrity",["Duplicate-submission checks inside SQL transactions across all save actions.","LINQ row deduplication; fixed JSON type mismatches that broke model binding."]],
+["History and access",["History views for 12 modules, matching original layouts and fully mobile responsive.","Role-based access control with permission-driven UI visibility."]],
+["Usability",["HTML-to-PDF export, Select2 and SweetAlert2 prompts, session auto-logout."]]],
+o:"Gave management a dependable daily view of finance and operations."},
+{n:"Website",t:"Daewoo Express Corporate Website",d:"Customer-facing ticketing and information website.",s:["ASP.NET Core MVC","C#","JSON","System.Text.Json","Razor","Bootstrap"],
+g:[["Terminal locations",["Converted 58 terminal addresses from Excel into JSON.","Replaced a hardcoded list with dynamic loading, in-memory caching and Get Directions links."]],
+["Content and quality",["Authored FAQ content for 10+ topics: booking, payments, refunds and accounts.","Led a pre-launch UAT review that documented 14+ defects."]]],
+o:"Made the site easier to maintain and ready for go-live."},
+{n:"Smart Transit",t:"Smart Transit Management System",d:"Operations and insurance management for the bus fleet.",s:["ASP.NET Core","ADO.NET","SQL Server","jQuery","Bootstrap"],
+g:[["Modules",["Insurance, Outsourced Bus, Surveys, and Complaints and Feedback."]],["Reporting",["Dashboards and reporting workflows backed by stored procedures."]]],o:"Gave management structured visibility into fleet operations."},
+{n:"Care Connect",t:"Care Connect",d:"Quiz and assessment module for employees.",s:["ASP.NET Core MVC","ADO.NET","Razor Partial Views","DataTables","SweetAlert2"],
+g:[["Quiz experience",["Countdown timer with automatic submission and answered-question progress bar."]],["Reports and review",["Date-filtered reports with Copy, Excel and Print export.","AJAX candidate lists and attempt review with correct answers in green and wrong answers in red."]]],o:"Made quiz results quick to audit without page reloads."}];
+const PAST=["Shipped 5+ production applications across .NET and MERN stacks, including e-commerce, banking and payroll, and REST APIs.","Developed ASP.NET Core MVC applications with N-Tier Architecture, Repository Pattern and Entity Framework Core.","Integrated ASP.NET Core Identity for role-based access with secure login and registration.","Programmed RESTful APIs with Node.js, Express.js and MongoDB, secured by JWT and bcrypt.","Assembled reusable React components and an Angular front end for a VPN application."];
 const PROJECTS=[
-{i:"🏗️",t:"Fixed Asset Management & Analytics",d:"Asset lifecycle, filtered reports, audit logging and a Chart.js dashboard.",g:["ASP.NET Core","SQL Server","Chart.js"]},
-{i:"✅",t:"ANF Uniform Request Workflow",d:"Master-detail approval workflow with transactions and email notifications.",g:["SMTP","SQL Transaction"]},
-{i:"📈",t:"Multi-Business Daily Feed Platform",d:"Daily reporting for 5 business units with validations and history views.",g:["jQuery","AJAX","SQL Server"]},
-{i:"🛒",t:"E-Commerce Platform",d:"Product approval, real-time search, cart and admin dashboard.",g:["EF Core","Identity","Bootstrap"]},
-{i:"🏦",t:"Banking & Payroll System",d:"Secure transactions, role-based authorization and financial reports.",g:["ASP.NET Core MVC","SQL Server"]},
-{i:"🍔",t:"Food Ordering REST API",d:"Orders, menu management and a complete JWT authentication flow.",g:["Node.js","Express","MongoDB"]}];
-function Reveal({children,delay=0}){
-  const r=useRef(),[v,setV]=useState(false);
-  useEffect(()=>{const o=new IntersectionObserver(([e])=>{if(e.isIntersecting){setV(true);o.disconnect()}},{threshold:.1});o.observe(r.current);return()=>o.disconnect()},[]);
-  return h("div",{ref:r,className:"rv"+(v?" in":""),style:{transitionDelay:delay+"ms"}},children);
-}
-function Count({to,s}){
-  const r=useRef(),[n,setN]=useState(0);
-  useEffect(()=>{const o=new IntersectionObserver(([e])=>{if(!e.isIntersecting)return;o.disconnect();let st=null;const f=t=>{st=st||t;const p=Math.min((t-st)/1400,1);setN(Math.round(to*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)});o.observe(r.current);return()=>o.disconnect()},[]);
-  return h("b",{ref:r},n+s);
-}
-function Typer({words}){
-  const [i,setI]=useState(0),[t,setT]=useState(""),[d,setD]=useState(false);
-  useEffect(()=>{
-    const w=words[i];
-    const id=setTimeout(()=>{
-      if(!d){setT(w.slice(0,t.length+1));if(t.length+1===w.length)setD(true)}
-      else{setT(w.slice(0,t.length-1));if(t.length-1===0){setD(false);setI((i+1)%words.length)}}
-    },d&&t===w?1300:d?35:80);
-    return()=>clearTimeout(id);
-  },[t,d,i]);
-  return h("span",{className:"typ"},t);
-}
-function Avatar(){
-  const [src,setSrc]=useState("profile.jpg"),f=useRef();
-  const pick=e=>{const file=e.target.files[0];if(!file)return;const r=new FileReader();r.onload=()=>setSrc(r.result);r.readAsDataURL(file)};
-  return h("div",{className:"dp",onClick:()=>f.current.click(),title:"Click to preview your photo"},
-    h("div",{className:"in"},src?h("img",{src,alt:NAME}):h(React.Fragment,null,h("div",{className:"ini grad"},"SH"),h("small",null,"Click to add photo"))),
-    h("input",{ref:f,type:"file",accept:"image/*",onChange:pick,style:{display:"none"}}));
-}
+{i:"🏗️",t:"Fixed Asset Management",d:"Asset lifecycle, filtered reports, audit logging and dashboard.",g:["ASP.NET Core","SQL Server","Chart.js"]},
+{i:"✅",t:"ANF Uniform Request",d:"Approval workflow with transactions and email notifications.",g:["SMTP","SQL Transaction"]},
+{i:"📈",t:"Daily Feed Platform",d:"Reporting for 5 business units with validations and history.",g:["jQuery","AJAX","SQL Server"]},
+{i:"🛒",t:"E-Commerce Platform",d:"Product approval, live search, cart and admin dashboard.",g:["EF Core","Identity","Bootstrap"]},
+{i:"🏦",t:"Banking and Payroll",d:"Secure transactions, role-based access and financial reports.",g:["ASP.NET Core MVC","SQL Server"]},
+{i:"🍔",t:"Food Ordering API",d:"Orders, menu management and a JWT authentication flow.",g:["Node.js","Express","MongoDB"]}];
+function Reveal({children,delay=0}){const r=useRef(),[v,setV]=useState(false);
+useEffect(()=>{const o=new IntersectionObserver(([e])=>{if(e.isIntersecting){setV(true);o.disconnect()}},{threshold:.1});o.observe(r.current);return()=>o.disconnect()},[]);
+return h("div",{ref:r,className:"rv"+(v?" in":""),style:{transitionDelay:delay+"ms"}},children)}
+function Count({to,s}){const r=useRef(),[n,setN]=useState(0);
+useEffect(()=>{const o=new IntersectionObserver(([e])=>{if(!e.isIntersecting)return;o.disconnect();let st=null;const f=t=>{st=st||t;const p=Math.min((t-st)/1400,1);setN(Math.round(to*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)});o.observe(r.current);return()=>o.disconnect()},[]);
+return h("b",{ref:r},n+s)}
+function Typer({words}){const [i,setI]=useState(0),[t,setT]=useState(""),[d,setD]=useState(false);
+useEffect(()=>{const w=words[i];const id=setTimeout(()=>{if(!d){setT(w.slice(0,t.length+1));if(t.length+1===w.length)setD(true)}else{setT(w.slice(0,t.length-1));if(t.length-1===0){setD(false);setI((i+1)%words.length)}}},d&&t===w?1300:d?35:80);return()=>clearTimeout(id)},[t,d,i]);
+return h("span",{className:"typ"},t)}
+function Avatar(){const [src,setSrc]=useState(""),f=useRef();
+const pick=e=>{const file=e.target.files[0];if(!file)return;const r=new FileReader();r.onload=()=>setSrc(r.result);r.readAsDataURL(file)};
+return h("div",{className:"dp",onClick:()=>f.current.click(),title:"Click to preview your photo"},
+h("div",{className:"in"},src?h("img",{src,alt:NAME}):h(React.Fragment,null,h("div",{className:"ini grad"},"SH"),h("small",null,"Click to add photo"))),
+h("input",{ref:f,type:"file",accept:"image/*",onChange:pick,style:{display:"none"}}))}
+function Work(){const [k,setK]=useState(0),p=PROJ[k];
+return h("div",{className:"job"},h("h3",null,".NET Developer · Daewoo Pakistan"),h("div",{className:"d"},"Jun 2026 – Present · Lahore"),
+h("div",{className:"tabs",role:"tablist"},PROJ.map((x,i)=>h("button",{key:x.n,role:"tab","aria-selected":i===k,className:"tab",onClick:()=>setK(i)},x.n))),
+h("div",{className:"pan",key:k,role:"tabpanel"},h("h4",null,p.t),h("p",null,p.d),
+h("div",{className:"tech"},p.s.map(s=>h("span",{key:s},s))),
+h("div",{className:"gs"},p.g.map((g,i)=>h("div",{className:"g",key:g[0],style:{animationDelay:i*70+"ms"}},h("h5",null,g[0]),h("ul",null,g[1].map(b=>h("li",{key:b},b)))))),
+h("div",{className:"out"},"Impact: "+p.o)))}
 function Card({p}){
-  const mv=e=>{const b=e.currentTarget.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;e.currentTarget.style.transform="perspective(700px) rotateY("+x*10+"deg) rotateX("+(-y*10)+"deg) translateY(-4px)"};
-  return h("article",{className:"card",onMouseMove:mv,onMouseLeave:e=>{e.currentTarget.style.transform=""}},
-    h("div",{className:"ico"},p.i),h("h3",null,p.t),h("p",null,p.d),h("div",{className:"tags"},p.g.map(g=>h("span",{key:g},g))));
-}
-function App(){
-  const [th,setTh]=useState("");
-  useEffect(()=>{
-    try{const s=localStorage.getItem("th");if(s){setTh(s);document.documentElement.dataset.theme=s}}catch(e){}
-    const pg=document.getElementById("pg");
-    const on=()=>{const m=document.documentElement.scrollHeight-innerHeight;pg.style.width=(m>0?scrollY/m*100:0)+"%"};
-    addEventListener("scroll",on,{passive:true});return()=>removeEventListener("scroll",on);
-  },[]);
-  const flip=()=>{
-    const dark=th?th==="dark":matchMedia("(prefers-color-scheme: dark)").matches,n=dark?"light":"dark";
-    setTh(n);document.documentElement.dataset.theme=n;try{localStorage.setItem("th",n)}catch(e){}
-  };
-  return h(React.Fragment,null,
-    h("nav",null,h("b",{className:"grad"},NAME),h("div",null,["about","skills","experience","projects","contact"].map(s=>h("a",{key:s,href:"#"+s},s[0].toUpperCase()+s.slice(1))),h("button",{className:"tg",onClick:flip,"aria-label":"Toggle theme"},"◐"))),
-    h("section",{className:"hero"},h("div",{className:"blob b1"}),h("div",{className:"blob b2"}),
-      h("div",{className:"tx"},
-        h("span",{className:"badge"},h("i"),"Open to opportunities"),
-        h("div",{className:"hi"},"HELLO, I’M"),h("h1",null,h("span",{className:"grad"},NAME)),
-        h("div",{className:"role"},".NET Developer building ",h(Typer,{words:["enterprise web applications","secure ASP.NET Core systems","SQL Server solutions","scalable REST APIs"]})),
-        h("div",{className:"cta"},h("a",{className:"btn p",href:"#projects"},"View my work"),h("a",{className:"btn",href:"#contact"},"Contact me"))),
-      h(Avatar)),
-    h("section",{id:"about"},h(Reveal,null,h("h2",null,"About me"),
-      h("p",{className:"mut",style:{maxWidth:760}},"I’m a .NET Developer with nearly 2 years of experience building secure, scalable enterprise web applications with ASP.NET Core MVC, C#, Entity Framework Core, ADO.NET and SQL Server. I have a backend focus with full-stack exposure, and I’m strong in N-Tier architecture, RESTful API design, stored procedures, role-based access control and debugging. At Daewoo Pakistan I build and support business-critical platforms across fleet, insurance, finance and operations reporting."),
-      h("div",{className:"stats"},STATS.map(s=>h("div",{className:"stat",key:s[2]},h(Count,{to:s[0],s:s[1]}),h("small",null,s[2])))))),
-    h("section",{id:"skills"},h("h2",null,"Skills"),
-      h("div",{className:"grid",style:{marginBottom:28}},STRENGTHS.map((s,i)=>h(Reveal,{key:s[1],delay:i*90},h("article",{className:"card"},h("div",{className:"ico"},s[0]),h("h3",null,s[1]),h("p",{style:{margin:0}},s[2]))))),
-      STACK.map((g,i)=>h(Reveal,{key:g[0],delay:i*60},h("b",null,g[0]),h("div",{className:"chips"},g[1].map(c=>h("span",{key:c},c)))))),
-    h("section",{id:"experience"},h("h2",null,"Experience"),
-      h("div",{className:"tl"},JOBS.map(j=>h(Reveal,{key:j.c},h("div",{className:"job"},
-        h("h3",null,j.r+" · "+j.c),h("div",{className:"d"},j.d),
-        j.p.map(p=>h("div",{className:"pj",key:p.t},h("h4",null,p.t),h("div",{className:"tech"},p.s),h("ul",null,p.b.map(b=>h("li",{key:b},b)))))))))),
-    h("section",{id:"projects"},h("h2",null,"Key projects"),
-      h("div",{className:"grid"},PROJECTS.map((p,i)=>h(Reveal,{key:p.t,delay:i*100},h(Card,{p}))))),
-    h("section",{id:"education"},h(Reveal,null,h("h2",null,"Education"),
-      h("b",null,"Bachelor of Science in Software Engineering"),h("div",{className:"mut"},"COMSATS University Islamabad, Abbottabad Campus · 2021 – 2025"))),
-    h("section",{id:"contact"},h(Reveal,null,h("h2",null,"Let’s work together"),
-      h("p",{className:"mut"},"Open to backend and .NET opportunities. Feel free to reach out."),
-      h("div",{className:"ct"},h("a",{className:"btn p",href:"mailto:"+EMAIL},"Email me"),h("a",{className:"btn",href:LINKEDIN,target:"_blank",rel:"noopener"},"LinkedIn"),h("a",{className:"btn",href:"tel:"+PHONE.replace(/-/g,"")},PHONE)))),
-    h("footer",null,"© "+new Date().getFullYear()+" "+NAME));
-}
+const mv=e=>{const b=e.currentTarget.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;e.currentTarget.style.transform="perspective(700px) rotateY("+x*10+"deg) rotateX("+(-y*10)+"deg) translateY(-4px)"};
+return h("article",{className:"card",onMouseMove:mv,onMouseLeave:e=>{e.currentTarget.style.transform=""}},h("div",{className:"ico"},p.i),h("h3",null,p.t),h("p",null,p.d),h("div",{className:"tags"},p.g.map(g=>h("span",{key:g},g))))}
+function App(){const [th,setTh]=useState(""),[on,setOn]=useState("");
+useEffect(()=>{
+try{const s=localStorage.getItem("th");if(s){setTh(s);document.documentElement.dataset.theme=s}}catch(e){}
+const pg=document.getElementById("pg");
+const sc=()=>{const m=document.documentElement.scrollHeight-innerHeight;pg.style.width=(m>0?scrollY/m*100:0)+"%"};
+addEventListener("scroll",sc,{passive:true});
+const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)setOn(e.target.id)}),{rootMargin:"-45% 0px -50% 0px"});
+document.querySelectorAll("section[id]").forEach(s=>o.observe(s));
+return()=>{removeEventListener("scroll",sc);o.disconnect()}},[]);
+const flip=()=>{const dark=th?th==="dark":matchMedia("(prefers-color-scheme: dark)").matches,n=dark?"light":"dark";setTh(n);document.documentElement.dataset.theme=n;try{localStorage.setItem("th",n)}catch(e){}};
+const spot=e=>{const b=e.currentTarget.getBoundingClientRect();e.currentTarget.style.setProperty("--mx",e.clientX-b.left+"px");e.currentTarget.style.setProperty("--my",e.clientY-b.top+"px")};
+return h(React.Fragment,null,
+h("nav",null,h("b",{className:"grad"},NAME),h("div",null,["about","skills","experience","projects","contact"].map(s=>h("a",{key:s,href:"#"+s,className:on===s?"on":""},s[0].toUpperCase()+s.slice(1))),h("button",{className:"tg",onClick:flip,"aria-label":"Toggle theme"},"◐"))),
+h("section",{className:"hero",onMouseMove:spot},h("div",{className:"blob b1"}),h("div",{className:"blob b2"}),
+h("div",{className:"tx"},h("span",{className:"badge"},h("i"),"Open to opportunities"),h("div",{className:"hi"},"Hello, I’m"),h("h1",null,h("span",{className:"grad"},NAME)),
+h("div",{className:"role"},".NET Developer building ",h(Typer,{words:["enterprise web applications","secure ASP.NET Core systems","SQL Server solutions","scalable REST APIs"]})),
+h("div",{className:"cta"},h("a",{className:"btn p",href:"#experience"},"View my work"),h("a",{className:"btn",href:"#contact"},"Contact me"))),h(Avatar)),
+h("section",{id:"about"},h(Reveal,null,h("h2",null,"About me"),
+h("p",{className:"mut",style:{maxWidth:760}},"I’m a .NET Developer with 1+ years of experience building secure, scalable enterprise web applications with ASP.NET Core MVC, C#, Entity Framework Core, ADO.NET and SQL Server. I hold a Software Engineering degree, bring full-stack exposure across .NET and the MERN stack, and focus my career on backend development. I’m strong in N-Tier Architecture, RESTful API design, stored procedures, role-based access control and debugging."),
+h("div",{className:"stats"},STATS.map(s=>h("div",{className:"stat",key:s[2]},h(Count,{to:s[0],s:s[1]}),h("small",null,s[2])))))),
+h("section",{id:"skills"},h("h2",null,"Skills"),
+h("div",{className:"grid",style:{marginBottom:28}},STRENGTHS.map((s,i)=>h(Reveal,{key:s[1],delay:i*90},h("article",{className:"card"},h("div",{className:"ico"},s[0]),h("h3",null,s[1]),h("p",{style:{margin:0}},s[2]))))),
+STACK.map((g,i)=>h(Reveal,{key:g[0],delay:i*60},h("b",null,g[0]),h("div",{className:"chips"},g[1].map(c=>h("span",{key:c},c)))))),
+h("section",{id:"experience"},h("h2",null,"Experience"),h(Reveal,null,h(Work)),
+h(Reveal,null,h("div",{className:"job"},h("h3",null,"Developer · Nova Soft Tech"),h("div",{className:"d"},"Jan 2025 – May 2026 · Lahore"),
+h("div",{className:"pan"},h("div",{className:"g"},h("ul",null,PAST.map(b=>h("li",{key:b},b)))))))),
+h("section",{id:"projects"},h("h2",null,"Key projects"),h("div",{className:"grid"},PROJECTS.map((p,i)=>h(Reveal,{key:p.t,delay:i*100},h(Card,{p}))))),
+h("section",{id:"education"},h(Reveal,null,h("h2",null,"Education"),h("b",null,"Bachelor of Science in Software Engineering"),h("div",{className:"mut"},"COMSATS University Islamabad, Abbottabad Campus · 2021 – 2025"))),
+h("section",{id:"contact"},h(Reveal,null,h("h2",null,"Let’s work together"),h("p",{className:"mut"},"Open to backend and .NET opportunities. Feel free to reach out."),
+h("div",{className:"ct"},h("a",{className:"btn p",href:"mailto:"+EMAIL},"Email me"),h("a",{className:"btn",href:LINKEDIN,target:"_blank",rel:"noopener"},"LinkedIn"),h("a",{className:"btn",href:"tel:"+PHONE.replace(/-/g,"")},PHONE)))),
+h("footer",null,"© "+new Date().getFullYear()+" "+NAME))}
 ReactDOM.createRoot(document.getElementById("root")).render(h(App));
 </script>
 </body>
