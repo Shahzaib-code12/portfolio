@@ -130,7 +130,7 @@ return h("b",{ref:r},n+s)}
 function Typer({words}){const [i,setI]=useState(0),[t,setT]=useState(""),[d,setD]=useState(false);
 useEffect(()=>{const w=words[i];const id=setTimeout(()=>{if(!d){setT(w.slice(0,t.length+1));if(t.length+1===w.length)setD(true)}else{setT(w.slice(0,t.length-1));if(t.length-1===0){setD(false);setI((i+1)%words.length)}}},d&&t===w?1300:d?35:80);return()=>clearTimeout(id)},[t,d,i]);
 return h("span",{className:"typ"},t)}
-function Avatar(){const [src,setSrc]=useState(""),f=useRef();
+function Avatar(){function Avatar(){const [src,setSrc]=useState("profile.jpg"),f=useRef();
 const pick=e=>{const file=e.target.files[0];if(!file)return;const r=new FileReader();r.onload=()=>setSrc(r.result);r.readAsDataURL(file)};
 return h("div",{className:"dp",onClick:()=>f.current.click(),title:"Click to preview your photo"},
 h("div",{className:"in"},src?h("img",{src,alt:NAME}):h(React.Fragment,null,h("div",{className:"ini grad"},"SH"),h("small",null,"Click to add photo"))),
